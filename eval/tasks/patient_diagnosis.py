@@ -316,7 +316,7 @@ def _dedup_across_lists(
     def _dedup_single(entries: list[dict]) -> list[dict]:
         seen: dict[str, dict] = {}
         for e in entries:
-            cat = normalize_icd10(e["icd10"])[:3]
+            cat = normalize_icd10(e["icd10"])
             if not cat:
                 continue
             # S/T injury: 5-char dedup
